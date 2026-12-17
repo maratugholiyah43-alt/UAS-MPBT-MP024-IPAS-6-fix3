@@ -1477,9 +1477,9 @@ function applyResultPresentation(reason, rankInfo) {
     msgCard.classList.add("high-rank");
     badge.textContent = `PERINGKAT #${rankInfo.rank} DARI ${rankInfo.total}`;
     icon.textContent = rankInfo.rank === 1 ? "👑" : "🎉";
-    heading.textContent = "Yeay, Selamat!";
+    heading.textContent = "Alhamdulillah, Selamat anak sholih!";
     const speedNote = pacePerQ <= 12 ? " Gerak dan jawabanmu juga gesit banget!" : "";
-    msgCard.textContent = `Yeay, selamat!! Keren banget, kamu masuk Peringkat #${rankInfo.rank} dengan ${score} poin!${speedNote} Terus pertahankan semangat belajarmu ya!`;
+    msgCard.textContent = `Alhamdulillah, selamat anak sholih!! Keren banget, kamu masuk Peringkat #${rankInfo.rank} dengan ${score} poin!${speedNote} Terus pertahankan semangat belajarmu ya!`;
   } else {
     banner.classList.add("low-rank");
     msgCard.classList.add("low-rank");
@@ -1487,9 +1487,9 @@ function applyResultPresentation(reason, rankInfo) {
     icon.textContent = "🚀";
     heading.textContent = "Tetap Semangat!";
     if (pacePerQ > 14 && correctCount > 0) {
-      msgCard.textContent = `Ayo semangat! Posisimu saat ini di Peringkat #${rankInfo.rank}. Coba main lagi dengan langkah yang lebih cepat dan tepat supaya waktumu makin hemat dan skor melesat!`;
+      msgCard.textContent = `Ayo semangat anak sholih! Posisimu saat ini di Peringkat #${rankInfo.rank}. Coba main lagi dengan langkah yang lebih cepat dan tepat supaya waktumu makin hemat dan skor melesat!`;
     } else {
-      msgCard.textContent = `Ayo semangat, kamu sudah berani mencoba sampai selesai! Posisimu di Peringkat #${rankInfo.rank}—yuk ulangi lagi untuk mengejar peringkat atas!`;
+      msgCard.textContent = `Ayo semangat terus ya nak, kamu sudah berani mencoba sampai selesai! Posisimu di Peringkat #${rankInfo.rank}—yuk ulangi lagi untuk mengejar peringkat atas!`;
     }
   }
 }
